@@ -1,7 +1,7 @@
 import socket
 import json
 
-HOST = "192.168.56.1"
+HOST = "192.168.40.47"
 PORT = 5000
 
 server_socket = socket.socket(
