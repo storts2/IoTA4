@@ -1,9 +1,9 @@
 import socket
 import json
 
-DEVICE_ID = "192.168.56.1"
+DEVICE_ID = "piClient"
 
-HOST = "localhost"
+HOST = "192.168.56.1"
 PORT = 5000
 
 client_socket = socket.socket(
