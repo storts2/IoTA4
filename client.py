@@ -36,7 +36,7 @@ while True:
 
     print(reply)
 
-    if waterLevel == "EXIT":
+    if waterLevel.lower() == "exit":
         break
 
 client_socket.close()
