@@ -1,7 +1,7 @@
 import socket
 import json
 
-HOST = "localhost"
+HOST = "192.168.56.1"
 PORT = 5000
 
 server_socket = socket.socket(
@@ -48,7 +48,7 @@ while True:
         client_socket.sendall(
             reply.encode()
         )
-        
+
     else:
 
         if water_level < 20:

@@ -1,7 +1,7 @@
 import socket
 import json
 
-DEVICE_ID = "piClient"
+DEVICE_ID = "192.168.56.1"
 
 HOST = "localhost"
 PORT = 5000
